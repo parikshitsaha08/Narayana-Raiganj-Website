@@ -1,0 +1,114 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+  <header class="main-heading">
+    <h1>
+      <div class="logo">
+        <img src="logo1.png" id="logo2">
+        <div id="logo3">
+          <div id="P">NARAYANA</div>
+          <div id="S">GROUP OF SCHOOLS</div>
+        </div>
+      </div>
+    </h1>
+  </header>
+  <div class="card" role="application" aria-label="Scientific calculator">
+    <div class="display" id="display">
+      <div class="small" id="history">&nbsp;</div>
+      <div>
+        <span class="main" id="expr">0</span><span id="cursor">|</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="switch">
+        <label class="memory">Mode:</label>
+        <label style="font-size:13px;margin-left:6px" id="deg">Deg<input type="radio" name="angle" id="deg" checked
+            style="margin-left:6px"></label>
+        <label style="font-size:13px;margin-left:6px" id="rad">Rad<input type="radio" name="angle" id="rad"
+            style="margin-left:6px"></label>
+      </div>
+      <div class="memory" id="memIndicator">M: 0</div>
+
+    </div>
+    <div class="keys" id="keys">
+      <!-- row 1 -->
+      <button class="key func" data-key="MC">MC</button>
+      <button class="key func" data-key="MR">MR</button>
+      <button class="key func" data-key="M+">M+</button>
+      <button class="key func" data-key="M-">M-</button>
+      <button class="key op" data-key="C">C</button>
+
+      <!-- row 2 -->
+      <button class="key func" data-key="sin">sin</button>
+      <button class="key func" data-key="cos">cos</button>
+      <button class="key func" data-key="tan">tan</button>
+      <button class="key func" data-key="ln">ln</button>
+      <button class="key op" data-key="(">(</button>
+
+      <!-- row 3 -->
+      <button class="key func" data-key="asin">asin</button>
+      <button class="key func" data-key="acos">acos</button>
+      <button class="key func" data-key="atan">atan</button>
+      <button class="key func" data-key="log">log</button>
+      <button class="key op" data-key=")">)</button>
+
+      <!-- row 4 -->
+      <button class="key func" data-key="%">%</button>
+      <button class="key func" data-key="e">e</button>
+      <button class="key func" data-key="phi">φ</button>
+      <button class="key func" data-key="tau">τ</button>
+      <button class="key func" data-key="inv">inv</button>
+
+      <!-- row 5 -->
+      <button class="key func" data-key="rnd">Rnd</button>
+      <button class="key func" data-key="x2">x²</button>
+      <button class="key func" data-key="x3">x³</button>
+      <button class="key op" data-key="/">÷</button>
+      <button class="key func" data-key="del">DEL</button>
+
+      <!-- row 6 -->
+      <button class="key num" data-key="7">7</button>
+      <button class="key num" data-key="8">8</button>
+      <button class="key num" data-key="9">9</button>
+      <button class="key op" data-key="^">^</button>
+      <button class="key func" data-key="sqrt">√</button>
+
+      <!-- row 7 -->
+      <button class="key num" data-key="4">4</button>
+      <button class="key num" data-key="5">5</button>
+      <button class="key num" data-key="6">6</button>
+      <button class="key op" data-key="*">×</button>
+      <button class="key func" data-key="!">n!</button>
+
+      <!-- row 8 -->
+      <button class="key num" data-key="1">1</button>
+      <button class="key num" data-key="2">2</button>
+      <button class="key num" data-key="3">3</button>
+      <button class="key op" data-key="-">−</button>
+      <button class="key func" data-key="pi">π</button>
+
+      <!-- row 9 -->
+      <button class="key num" data-key="0">0</button>
+      <button class="key num" data-key=".">.</button>
+      <button class="key func" data-key="ans">Ans</button>
+      <button class="key op" data-key="+">+</button>
+      <button class="key equals" data-key="=">=</button>
+
+    </div>
+
+
+  </div>
+  <script src="Script.js"></script>
+</body>
+
+</html>
